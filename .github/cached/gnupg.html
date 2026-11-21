@@ -5,7 +5,7 @@
 <head>
 <title>The GNU Privacy Guard</title>
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
-<meta name="DC.Date" content="2026-09-23" />
+<meta name="DC.Date" content="2026-11-20" />
 <meta name="DC.Language" content="en" />
 <meta name="DC.Title" content="The GNU Privacy Guard" />
 <meta name="DC.Description"
@@ -137,7 +137,7 @@ page for other maintained versions.
 <p>
 <a href="https://www.gpg4win.org">Gpg4win</a> is a Windows version of GnuPG featuring a context menu tool, a
 crypto manager, and an Outlook plugin to send and receive standard
-PGP/MIME mails.  The current version of Gpg4win is 5.1.1.
+PGP/MIME mails.  The current version of Gpg4win is 5.1.2.
 </p>
 
 <div class="pure-g">
@@ -180,6 +180,30 @@ The latest blog entries:
 The latest release news:<br  />
 (<a href="news.html">all news</a>)
 </p>
+
+<h3 id="orgf00a1e2">Security advisory T8557 for GPGME (2026-11-20)</h3>
+<p>
+A critical security bug was found in GPGME.  A new version of GPGME as
+well as several binary packages have been released.
+</p>
+
+<p>
+By using an OpenPGP key containing a crafted very long user id makes
+it possible to trigger a <i>double free</i>.  This <i>double free</i> can be
+used exfiltrate data from applications for example by sending signed
+data.  Exploiting this bug to mount an Remote Code Execution attack
+(RCE) can't be ruled out.  Thus an <b>immediate update is highly
+suggested</b>.
+</p>
+
+<p>
+The internal ID is <a href="https://static.dev.gnupg.org/T8557">T8557</a>, the CVE-id is CVE-2026-129975.
+</p>
+
+<p>
+{<a href="https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html">Read more</a>}
+</p>
+
 
 <h3 id="org3827c1d">GnuPG 2.5.24 and Gpg4win 5.1.1 released (2026-09-23)</h3>
 <p>
@@ -467,7 +491,7 @@ of <a href="https://www.gpg4win.org/version5.html">Gpg4win 5.0</a>.
     <a rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/"
     >Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.  See
     <a href="/copying.html">copying</a> for details.
-    Page <a href="https://git.gnupg.org/cgi-bin/gitweb.cgi?p=gnupg-doc.git;a=blob;f=web/index.org">source</a> last changed on 2026-09-23.
+    Page <a href="https://git.gnupg.org/cgi-bin/gitweb.cgi?p=gnupg-doc.git;a=blob;f=web/index.org">source</a> last changed on 2026-11-20.
   </div>
 </div>
 </div><!-- end wrapper -->
